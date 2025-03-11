@@ -15,4 +15,5 @@ Topics:
 - Finalized Project Assignment 2.
 - Julianne and Allison review their database planning progress.
 - Alexander, Osmar, and Rohith reviewed their UI planning.
+- Discussed the best way to structure our GitHub repository.
 - Everyone will start coding based on the requirements.
