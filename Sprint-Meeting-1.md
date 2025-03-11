@@ -1,3 +1,5 @@
+Date/Time: February 26th, 7:00 pm
+
 Attendees:
 * Allison Coates
 * Julianne Furey
