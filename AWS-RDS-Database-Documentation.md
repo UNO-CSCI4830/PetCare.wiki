@@ -44,20 +44,20 @@ The database schema has been fully implemented on AWS RDS with test data. Two AP
 
 1. **Users API (users.py)**:
    * Full CRUD operations implemented (Create, Read, Update, Delete)
-   * GET `/users` - Retrieves all users from the database
-   * GET `/users/{id}` - Retrieves a specific user by ID
-   * POST `/users` - Creates a new user
-   * PUT `/users/{id}` - Updates an existing user
-   * DELETE `/users/{id}` - Deletes a user
+   * GET [`http://localhost:5001/users`](http://localhost:5001/users) - Retrieves all users from the database
+   * GET `http://localhost:5001/users/{id}` - Retrieves a specific user by ID (e.g., [`http://localhost:5001/users/1`](http://localhost:5001/users/1))
+   * POST `http://localhost:5001/users` - Creates a new user
+   * PUT `http://localhost:5001/users/{id}` - Updates an existing user
+   * DELETE `http://localhost:5001/users/{id}` - Deletes a user
 
 2. **Pets API (pets.py)**:
    * Full CRUD operations implemented with pet-owner relationships
-   * GET `/pets` - Retrieves all pets from the database
-   * GET `/pets/{id}` - Retrieves a specific pet with owner information
-   * GET `/pets/user/{id}` - Retrieves all pets owned by a specific user
-   * POST `/pets` - Creates a new pet with ownership
-   * PUT `/pets/{id}` - Updates an existing pet
-   * DELETE `/pets/{id}` - Deletes a pet
+   * GET [`http://localhost:5001/pets`](http://localhost:5001/pets) - Retrieves all pets from the database
+   * GET `http://localhost:5001/pets/{id}` - Retrieves a specific pet with owner information (e.g., [`http://localhost:5001/pets/1`](http://localhost:5001/pets/1))
+   * GET `http://localhost:5001/pets/user/{id}` - Retrieves all pets owned by a specific user (e.g., [`http://localhost:5001/pets/user/1`](http://localhost:5001/pets/user/1))
+   * POST `http://localhost:5001/pets` - Creates a new pet with ownership
+   * PUT `http://localhost:5001/pets/{id}` - Updates an existing pet
+   * DELETE `http://localhost:5001/pets/{id}` - Deletes a pet
 
 All other API endpoints are structured but still need to be connected to the database.
 
