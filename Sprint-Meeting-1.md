@@ -1,13 +1,13 @@
 Date/Time: February 26th, 7:00 pm
 
 Attendees:
-* Allison Coates
-* Julianne Furey
-* Osmar Carboney
-* Rohith Chandra Sai Talluri
-* Farrukh Garurov
-* Sarah Lemi
-* Alexander Jimenez
+- [x] Allison Coates
+- [x] Julianne Furey
+- [x] Osmar Carboney
+- [x] Rohith Chandra Sai Talluri
+- [x] Farrukh Garurov
+- [x] Sarah Lemi
+- [x] Alexander Jimenez
 
 Topics:
 * Began to work on software requirements assignment.
