@@ -5,8 +5,8 @@ Attendees:
 - [x] Allison Coates
 - [x] Julianne Furey
 - [x] Osmar Carboney
-- [] Rohith Chandra Sai Talluri
-- [] Farrukh Garurov
+- [ ] Rohith Chandra Sai Talluri
+- [ ] Farrukh Garurov
 - [x] Sarah Lemi
 - [x] Alexander Jimenez
 
