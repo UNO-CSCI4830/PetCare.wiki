@@ -2,11 +2,13 @@ Date/Time: March 12th, 7:00 pm
 
 Attendees:
 
-- Allison Coates
-- Julianne Furey
-- Osmar Carboney
-- Sarah Lemi
-- Alexander Jimenez
+- [x] Allison Coates
+- [x] Julianne Furey
+- [x] Osmar Carboney
+- [] Rohith Chandra Sai Talluri
+- [] Farrukh Garurov
+- [x] Sarah Lemi
+- [x] Alexander Jimenez
 
 Topics:
 
