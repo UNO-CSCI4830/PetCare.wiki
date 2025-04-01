@@ -59,6 +59,14 @@ The database schema has been fully implemented on AWS RDS with test data. Two AP
    * PUT `http://localhost:5001/pets/{id}` - Updates an existing pet
    * DELETE `http://localhost:5001/pets/{id}` - Deletes a pet
 
+3. **Activities API (activities.py)**:
+   * Full CRUD operations implemented
+   * GET [`http://localhost:5001/activities`](http://localhost:5001/activities) - Retrieves all activities from the database
+   * GET `http://localhost:5001/activities/{id}` - Retrieves a specific activity by ID (e.g., [`http://localhost:5001/activities/1`](http://localhost:5001/activities/1))
+   * POST `http://localhost:5001/activities` - Creates a new activity
+   * PUT `http://localhost:5001/activities/{id}` - Updates an existing activity
+   * DELETE `http://localhost:5001/activities/{id}` - Deletes an activity
+
 All other API endpoints are structured but still need to be connected to the database.
 
 ## Future Work
