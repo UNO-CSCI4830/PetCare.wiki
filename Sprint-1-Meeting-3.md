@@ -6,7 +6,7 @@ Attendees:
 - [x] Julianne Furey
 - [x] Osmar Carboney
 - [ ] Rohith Chandra Sai Talluri (excused)
-- [ ] Farrukh Garurov (excused)
+- [ ] Farrukh Gafurov (excused)
 - [x] Sarah Lemi
 - [x] Alexander Jimenez
 
