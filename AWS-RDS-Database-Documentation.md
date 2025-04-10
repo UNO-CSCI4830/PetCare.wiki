@@ -40,7 +40,7 @@
    * You can view actual pet data from the database at: `http://localhost:5001/pets`
 
 ## Current Implementation Status
-The database schema has been fully implemented on AWS RDS with test data. Two API endpoints are now fully functional with database integration:
+The database schema has been fully implemented on AWS RDS with test data. Several API endpoints are now fully functional with database integration:
 
 1. **Users API (users.py)**:
    * Full CRUD operations implemented (Create, Read, Update, Delete)
@@ -75,7 +75,7 @@ The database schema has been fully implemented on AWS RDS with test data. Two AP
    * PUT `http://localhost:5001/appointments/{id}` - Updates an existing appointment
    * DELETE `http://localhost:5001/appointments/{id}` - Deletes an appointment
 
-All other API endpoints are structured but still need to be connected to the database.
+Other API endpoints are structured but still need to be connected to the database.
 
 ## Future Work
 The next development phases will include:
