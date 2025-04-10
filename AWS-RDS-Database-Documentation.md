@@ -77,6 +77,17 @@ The database schema has been fully implemented on AWS RDS with test data. Severa
 
 Other API endpoints are structured but still need to be connected to the database.
 
+## Image Serving for Pet Profiles
+
+### Implementation Details
+* Images are stored in `backend/static/pet_images/`
+* Accessible via `/pet_images/{filename}` endpoint
+* Each pet object now includes a `profile_picture_url` field in API responses
+
+### Frontend Usage
+* Use `profile_picture_url` directly in image src attributes
+* Example: `<img src={pet.profile_picture_url} alt={pet.name} />`
+
 ## Future Work
 The next development phases will include:
 * Implementing database connectivity for remaining API endpoints
