@@ -1,4 +1,4 @@
-Date/Time: March 26th, 7:00 pm
+Date/Time: April 2nd, 7:00 pm
 
 Attendees:
 
