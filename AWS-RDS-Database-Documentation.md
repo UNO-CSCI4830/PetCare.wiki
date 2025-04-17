@@ -75,6 +75,22 @@ The database schema has been fully implemented on AWS RDS with test data. Severa
    * PUT `http://localhost:5001/appointments/{id}` - Updates an existing appointment
    * DELETE `http://localhost:5001/appointments/{id}` - Deletes an appointment
 
+5. **Vaccinations API (vaccinations.py)**:
+   * Full CRUD operations implemented
+   * GET [`http://localhost:5001/vaccinations`](http://localhost:5001/vaccinations) - Retrieves all vaccination records from the database
+   * GET `http://localhost:5001/vaccinations/{id}` - Retrieves a specific vaccination by ID (e.g., [`http://localhost:5001/vaccinations/1`](http://localhost:5001/vaccinations/1))
+   * POST `http://localhost:5001/vaccinations` - Creates a new vaccination record
+   * PUT `http://localhost:5001/vaccinations/{id}` - Updates an existing vaccination record
+   * DELETE `http://localhost:5001/vaccinations/{id}` - Deletes a vaccination record
+
+6. **Medications API (medications.py)**:
+   * Full CRUD operations implemented
+   * GET [`http://localhost:5001/medications`](http://localhost:5001/medications) - Retrieves all medication records from the database
+   * GET `http://localhost:5001/medications/{id}` - Retrieves a specific medication by ID (e.g., [`http://localhost:5001/medications/1`](http://localhost:5001/medications/1))
+   * POST `http://localhost:5001/medications` - Creates a new medication record
+   * PUT `http://localhost:5001/medications/{id}` - Updates an existing medication record
+   * DELETE `http://localhost:5001/medications/{id}` - Deletes a medication record
+
 Other API endpoints are structured but still need to be connected to the database.
 
 ## Image Serving for Pet Profiles
