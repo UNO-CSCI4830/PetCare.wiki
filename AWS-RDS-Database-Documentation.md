@@ -107,6 +107,13 @@ The database schema has been fully implemented on AWS RDS with test data. Most A
    * GET `http://localhost:5001/resources` - Retrieves all resources
    * POST `http://localhost:5001/resources` - Creates a new resource
 
+9. **Contacts API (contacts.py)**:
+   * Basic operations implemented
+   * GET `http://localhost:5001/contacts` - Retrieves all contacts from the database
+   * POST `http://localhost:5001/contacts` - Creates a new contact (untested)
+   * PUT `http://localhost:5001/contacts/{id}` - Updates a contact (untested)
+   * DELETE `http://localhost:5001/contacts/{id}` - Deletes a contact (untested)
+
 ## Image Serving for Pet Profiles
 
 ### Implementation Details
