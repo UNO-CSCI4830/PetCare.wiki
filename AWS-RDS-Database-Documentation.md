@@ -40,7 +40,7 @@
    * You can view actual pet data from the database at: `http://localhost:5001/pets`
 
 ## Current Implementation Status
-The database schema has been fully implemented on AWS RDS with test data. Most API endpoints are now fully functional with database integration, with the exception of pet sharing functionality, which is planned for future development:
+The database schema has been fully implemented on AWS RDS with test data. Most API endpoints are now fully functional with database integration, with the exception of pet sharing functionality, which is planned for future development. Some endpoints may require additional testing and refinement:
 
 1. **Users API (users.py)**:
    * Full CRUD operations implemented (Create, Read, Update, Delete)
@@ -110,9 +110,9 @@ The database schema has been fully implemented on AWS RDS with test data. Most A
 9. **Contacts API (contacts.py)**:
    * Basic operations implemented
    * GET `http://localhost:5001/contacts` - Retrieves all contacts from the database
-   * POST `http://localhost:5001/contacts` - Creates a new contact (untested)
-   * PUT `http://localhost:5001/contacts/{id}` - Updates a contact (untested)
-   * DELETE `http://localhost:5001/contacts/{id}` - Deletes a contact (untested)
+   * POST `http://localhost:5001/contacts` - Creates a new contact
+   * PUT `http://localhost:5001/contacts/{id}` - Updates a contact
+   * DELETE `http://localhost:5001/contacts/{id}` - Deletes a contact
 
 ## Image Serving for Pet Profiles
 
