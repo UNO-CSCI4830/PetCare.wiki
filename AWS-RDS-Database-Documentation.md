@@ -47,6 +47,7 @@ The database schema has been fully implemented on AWS RDS with test data. Most A
    * GET [`http://localhost:5001/users`](http://localhost:5001/users) - Retrieves all users from the database
    * GET `http://localhost:5001/users/{id}` - Retrieves a specific user by ID (e.g., [`http://localhost:5001/users/1`](http://localhost:5001/users/1))
    * POST `http://localhost:5001/users` - Creates a new user
+   * POST `http://localhost:5001/users/login` - Authenticates a user using email and password (returns user details if valid, error if invalid)
    * PUT `http://localhost:5001/users/{id}` - Updates an existing user
    * DELETE `http://localhost:5001/users/{id}` - Deletes a user
 
@@ -127,7 +128,7 @@ The database schema has been fully implemented on AWS RDS with test data. Most A
 
 ## Future Work
 The next development phases will include:
-* Implementing database connectivity for remaining API endpoints
+* Finalizing remaining endpoints and frontend integration, with a focus on testing and interface functionality
 * Building out functionality for all planned features (pet tracking, medication management, etc.)
 * Enhancing relationship handling between different entities
 
