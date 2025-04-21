@@ -40,7 +40,7 @@
    * You can view actual pet data from the database at: `http://localhost:5001/pets`
 
 ## Current Implementation Status
-The database schema has been fully implemented on AWS RDS with test data. Several API endpoints are now fully functional with database integration:
+The database schema has been fully implemented on AWS RDS with test data. Most API endpoints are now fully functional with database integration, with the exception of pet sharing functionality, which is planned for future development:
 
 1. **Users API (users.py)**:
    * Full CRUD operations implemented (Create, Read, Update, Delete)
@@ -79,6 +79,7 @@ The database schema has been fully implemented on AWS RDS with test data. Severa
    * Full CRUD operations implemented
    * GET [`http://localhost:5001/vaccinations`](http://localhost:5001/vaccinations) - Retrieves all vaccination records from the database
    * GET `http://localhost:5001/vaccinations/{id}` - Retrieves a specific vaccination by ID (e.g., [`http://localhost:5001/vaccinations/1`](http://localhost:5001/vaccinations/1))
+   * GET `http://localhost:5001/vaccinations/pet/{id}` - Retrieves all vaccinations for a specific pet (e.g., `http://localhost:5001/vaccinations/pet/1`)
    * POST `http://localhost:5001/vaccinations` - Creates a new vaccination record
    * PUT `http://localhost:5001/vaccinations/{id}` - Updates an existing vaccination record
    * DELETE `http://localhost:5001/vaccinations/{id}` - Deletes a vaccination record
@@ -87,11 +88,24 @@ The database schema has been fully implemented on AWS RDS with test data. Severa
    * Full CRUD operations implemented
    * GET [`http://localhost:5001/medications`](http://localhost:5001/medications) - Retrieves all medication records from the database
    * GET `http://localhost:5001/medications/{id}` - Retrieves a specific medication by ID (e.g., [`http://localhost:5001/medications/1`](http://localhost:5001/medications/1))
+   * GET `http://localhost:5001/medications/pet/{id}` - Retrieves all medications for a specific pet (e.g., `http://localhost:5001/medications/pet/1`)
    * POST `http://localhost:5001/medications` - Creates a new medication record
    * PUT `http://localhost:5001/medications/{id}` - Updates an existing medication record
    * DELETE `http://localhost:5001/medications/{id}` - Deletes a medication record
 
-Other API endpoints are structured but still need to be connected to the database.
+7. **Diet Logs API (diets.py)**:
+   * Full CRUD operations implemented
+   * GET `http://localhost:5001/diets` - Retrieves all diet logs from the database
+   * GET `http://localhost:5001/diets/{id}` - Retrieves a specific diet log (e.g., `http://localhost:5001/diets/1`)
+   * GET `http://localhost:5001/diets/pet/{id}` - Retrieves all diet logs for a specific pet (e.g., `http://localhost:5001/diets/pet/1`)
+   * POST `http://localhost:5001/diets` - Creates a new diet log
+   * PUT `http://localhost:5001/diets/{id}` - Updates an existing diet log
+   * DELETE `http://localhost:5001/diets/{id}` - Deletes a diet log
+
+8. **Resources API (resources.py)**:
+   * Basic operations implemented
+   * GET `http://localhost:5001/resources` - Retrieves all resources
+   * POST `http://localhost:5001/resources` - Creates a new resource
 
 ## Image Serving for Pet Profiles
 
