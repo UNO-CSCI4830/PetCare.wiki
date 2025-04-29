@@ -1,5 +1,5 @@
 # Welcome to the PetCare wiki!
-Here is all of the tracking for the project.
+This is where we are tracking meetings and documentation for the project.
 
 # Team Members
  * Allison Coates
