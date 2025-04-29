@@ -115,6 +115,14 @@ The database schema has been fully implemented on AWS RDS with test data. Most A
    * PUT `http://localhost:5001/contacts/{id}` - Updates a contact
    * DELETE `http://localhost:5001/contacts/{id}` - Deletes a contact
 
+10. **Notifications API (notifications.py)**:
+     * Basic operations implemented
+     * Base URL: `http://localhost:5001/notifications`
+     * GET `http://localhost:5001/notifications?user_id={id}` - Retrieves all notifications for a specific user (e.g.,[`http://localhost:5001/notifications?user_id=1`](http://localhost:5001/notifications?user_id=1))
+     * POST `http://localhost:5001/notifications` - Creates a new notification
+     * PATCH `http://localhost:5001/notifications/{id}/read` - Marks a specific notification as read
+     * DELETE `http://localhost:5001/notifications/{id}` - Deletes a specific notification
+
 ## Image Serving for Pet Profiles
 
 ### Implementation Details
