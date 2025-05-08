@@ -1,1 +1,1 @@
-We are using the Issues tab as our Product Backlog. This is where the functional and non-functional requirements are stored. Under each requirement, we will add checklists and comments on it's progress.
+We are using the Issues tab as our Product Backlog. This is where the functional and non-functional requirements are stored. Under each requirement, we will add checklists and comments on its progress.
